@@ -2,7 +2,7 @@
 
 ## Table of contents
 
-- [Installation](# installation)
+- [Installation](#installation)
 - [Contributing](#contributing)
 - [Credits](#credits)
 - [License](#license)
